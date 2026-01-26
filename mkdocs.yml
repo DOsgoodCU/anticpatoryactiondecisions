@@ -1,4 +1,4 @@
-site_name: Cogeneration-Satellite Index Design and Evaluation
+site_name: Anticipatory Action Decisions
 theme:
   name: material
   logo: ""
@@ -11,7 +11,8 @@ theme:
 
 nav:
 - 'index.md'
-- 'game_time.md'
+- 'disastermandate.md' # this is intro and IPC table
+- 'something testing frequencies with hats'
 - 'peoplesinvestments.md'
 - 'discuss1.md'
 - 'peoplesregret.md'

@@ -1,15 +1,16 @@
-# Whats the point?
+# Imagining Anticipatory Action
 
-<img src="hat.jpg" alt="Hat" style="width:500px;">
+<img src="groupanalyzing.jpg" alt="groupanalyzing.jpg" style="width:500px;">
 
 Last updated: 
-Fri Dec  5 15:37:42 EST 2025
+Fri Jan  9 12:36:18 EST 2026
 
-This is an example of an exercise to help farmers, donors, and project partners evaluate if insurance would have value.  It is one use case—many others exist.
+In this exercise you will imagine you are a disaster decisionmaker 
+thinking about if it is possible to use forecasts to make disaster preparedness actions.
 
-It is intended to catalyze key discussions for investment and adaptation opportunities insurance could de-risk and incentivise, and to provide a quantitative tool for people to evaluate if it is meeting its needs.
+It is intended to introduce you to key concepts, terms, analysis, and trade-offs for Anticipatory Action projects.  
 
 Enter your email to proceed:
 
-<div id="slide-config" data-type="start" data-next="../game_time/"> </div>
+<div id="slide-config" data-type="start" data-next="../disastermandate.md/"> </div>
 
