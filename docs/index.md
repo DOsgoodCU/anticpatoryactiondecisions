@@ -12,5 +12,5 @@ It is intended to introduce you to key concepts, terms, analysis, and trade-offs
 
 Enter your email to proceed:
 
-<div id="slide-config" data-type="start" data-next="../disastermandate.md/"> </div>
+<div id="slide-config" data-type="start" data-next="../disastermandate/"> </div>
 

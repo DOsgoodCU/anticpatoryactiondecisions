@@ -39,5 +39,5 @@ requiring your professional judgement and official mandates and responsibilities
 Take a look at the IPC table and your rules for action.  
 Look at what years exceed or fall below the thresholds for action, and then answer the following questions.
 
-<div id="slide-config" data-type="kobo" data-next="../aahat/" data-kobo-id="0Wz0B9Wl" data-width="100%"> </div>
+<div id="slide-config" data-type="kobo" data-next="../probabilityanswers/" data-kobo-id="0Wz0B9Wl" data-width="100%"> </div>
 

@@ -18,5 +18,5 @@ You are allowed to put 5 markers in the to represent the probabilities of action
 
 Prepare yourself, and then fill out the form below
 
-<div id="slide-config" data-type="kobo" data-next="../something/" data-kobo-id="dNdbr6or" data-width="100%"> </div>
+<div id="slide-config" data-type="kobo" data-next="../aahatanswers/" data-kobo-id="dNdbr6or" data-width="100%"> </div>
 
