@@ -12,17 +12,14 @@ theme:
 nav:
 - 'index.md'
 - 'disastermandate.md' # this is intro and IPC table
-- 'something testing frequencies with hats'
-- 'peoplesinvestments.md'
-- 'discuss1.md'
-- 'peoplesregret.md'
-- 'round2.md'
-- 'peoplesinsuranceinvestments.md'
-- 'discuss2.md'
-- 'round3.md'
-- 'discuss3.md'
-- 'allocate.md'
-- 'insvsavediscuss.md'
+- 'probabilityanswers.md'
+- 'aahat.md'
+- 'aahatanswers.md'
+- 'budgets.md'
+- 'budgetanswers.md'
+- 'forecast.md'
+- 'forecastanswers.md'
+- 'forecasterror.md'
 
 plugins:
   - search
