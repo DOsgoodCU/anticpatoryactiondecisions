@@ -4,7 +4,9 @@ There are no right answers to the questions from the previous forms, there are o
 
 # Forecast Trigger Design and Action Design MUST be done together!
 
-It is a simultaneous solution of multiple equations.  The math is simply incorrect if disaster actors, funding constraints, and climate scientists are not all involved in both parts.
+![](designingtogether.jpg)
+
+Anticipatory action requires a simultaneous solution of multiple equations.  The math is simply incorrect if disaster actors, funding constraints, and climate scientists are not all involved in both parts.
 
 ## Action Design Depends On
 
