@@ -16,7 +16,7 @@
     
     
       
-        <title>Instructions - Anticipatory Action Decisions</title>
+        <title>Forecast Error Answers - Anticipatory Action Decisions</title>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#survey" class="md-skip">
+        <a href="#forecast-error-answers" class="md-skip">
           Skip to content
         </a>
       
@@ -106,7 +106,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Instructions
+              Forecast Error Answers
             
           </span>
         </div>
@@ -420,87 +420,67 @@
 
 
 
-<p>Slide Manager Instructions</p>
-<p>This project uses a simplified "Configuration Div" system to handle slide logic (forms, redirects, images, and email persistence). Instead of writing complex HTML/JS in every slide, you simply place one configuration line at the top of your Markdown file.</p>
-<ol>
-<li>Installation</li>
-</ol>
-<p>Ensure the following files are in place:</p>
-<p>JavaScript: docs/javascripts/slide-manager.js</p>
-<p>CSS: docs/stylesheets/styles.css</p>
-<p>Configuration: Update mkdocs.yml:</p>
-<p>extra_css:
-  - stylesheets/styles.css</p>
-<p>extra_javascript:
-  # kobo_loader.js is retained for backwards compatibility
-  - javascripts/kobo_loader.js
-  - javascripts/slide-manager.js</p>
-<ol>
-<li>How to Use</li>
-</ol>
-<p>At the top of your Markdown file (below the YAML frontmatter if you use it), add a single HTML <div> with the ID slide-config. The JavaScript reads this line to determine what to render.</p>
-<p>Type 1: Kobo Form Slide</p>
-<p>Displays a KoboToolbox form. It automatically prefills the user's email (if captured previously) and handles the redirect upon submission.</p>
-<p>Attributes:</p>
-<p>data-type="kobo"</p>
-<p>data-next: Path to the next slide (e.g., ../slide2/ or slide2.html).</p>
-<p>data-kobo-url: The URL of your Kobo form (e.g., https://ee.kobotoolbox.org/x/YourID).</p>
-<p>Example:</p>
-<div id="slide-config" 
-     data-type="kobo" 
-     data-next="../slide3/" 
-     data-kobo-url="[https://ee.kobotoolbox.org/x/aB1cD2eF](https://ee.kobotoolbox.org/x/aB1cD2eF)">
-</div>
-
-<h1 id="survey">Survey</h1>
-<p>Please complete the form below.</p>
-<p>Type 2: Figure Slide</p>
-<p>Displays an image and a "Next" button. It automatically adds a timestamp to the image URL to force a fresh reload (preventing stale cache issues).</p>
-<p>Attributes:</p>
-<p>data-type="figure"</p>
-<p>data-next: Path to the next slide.</p>
-<p>data-img: Path to your image file (e.g., assets/chart.png).</p>
-<p>Example:</p>
-<div id="slide-config" 
-     data-type="figure" 
-     data-next="../slide4/" 
-     data-img="https://dosgoodcu.github.io/auto-assets/public_investment_chart.png">
-</div>
-
-<h1 id="results">Results</h1>
-<p>Here is your latest performance graph.</p>
-<p>Type 3: Simple Text Slide</p>
-<p>Displays standard Markdown text with a "Next" button at the bottom.</p>
-<p>Attributes:</p>
-<p>data-type="simple"</p>
-<p>data-next: Path to the next slide.</p>
-<p>Example:</p>
-<div id="slide-config" 
-     data-type="simple" 
-     data-next="../slide2/">
-</div>
-
-<h1 id="information">Information</h1>
-<p>Read this important text. Click the button below when you are done.</p>
-<p>Type 4: Start Slide (Email Entry)</p>
-<p>The entry point. Asks the user for their email, saves it to session storage, and forwards it to the next slide.</p>
-<p>Attributes:</p>
-<p>data-type="start"</p>
-<p>data-next: Path to the first real content slide.</p>
-<p>Example:</p>
-<div id="slide-config" 
-     data-type="start" 
-     data-next="../slide1/">
-</div>
-
-<h1 id="welcome">Welcome</h1>
-<p>Please enter your email to begin the simulation.</p>
-<ol>
-<li>Key Features &amp; Troubleshooting</li>
-</ol>
-<p>Email Persistence: The system checks both the URL (?email=...) and Session Storage. This ensures the email variable is never lost between slides.</p>
-<p>Frame Busting: If a slide is loaded inside a small iframe (common with Kobo redirects), the script automatically forces the top-level window to navigate to the slide.</p>
-<p>Backward Compatibility: This system runs alongside kobo_loader.js. Old slides using <script>loadKoboForm(...)</script> will continue to work, but new slides should use the slide-config method.</p>
+<h1 id="forecast-error-answers">Forecast Error Answers</h1>
+<ul>
+<li>
+<p>Could you use the forecast to take action months before the drought starts? Answer: Yes</p>
+</li>
+<li>
+<p>Would that give you more time to prepare? Answer: Yes</p>
+</li>
+<li>
+<p>Could that reduce the negative impacts of drought on people? Answer: Yes</p>
+</li>
+<li>
+<p>What might be the problem with using the forecast? Answer: It might be wrong</p>
+</li>
+<li>
+<p>Which year is the worst humanitarian event in the table? Answer: 2017</p>
+</li>
+<li>
+<p>Did the April forecast trigger in that year? Answer: Yes, this is called worthy action</p>
+</li>
+<li>
+<p>What is the second worst humanitarian event in the table? Answer: 2019</p>
+</li>
+<li>
+<p>Did the April forecast trigger in that year? Answer: No, this is called fail to act.</p>
+</li>
+<li>
+<p>What is the 3rd worst humanitarian year?  Answer: 2015</p>
+</li>
+<li>
+<p>Does this year count as a year you would have needed to act using rule 2? Answer: No</p>
+</li>
+<li>
+<p>Does the forecast trigger for that year?  Answer: Yes, this is called fail to act.</p>
+</li>
+<li>
+<p>What are your thoughts about if you would accidentally act in a year that was bad, but not so bad that action was required by official mandate? Answer: You know best</p>
+</li>
+<li>
+<p>Could increasing frequency prevent failure to act?  Answer: Yes</p>
+</li>
+<li>
+<p>Could increasing frequency cause more actions in vain?  Answer: Yes</p>
+</li>
+<li>
+<p>Does the number of humanitarian crises impact the action frequency? Answer: Yes</p>
+</li>
+<li>
+<p>Does the action cost and budget impact the action frequency? Answer: Yes</p>
+</li>
+<li>
+<p>Does the forecast accuracy impact the action frequency? Answer: Yes</p>
+</li>
+<li>
+<p>Do humanitarian actors, funding managers, and forecast scientists all need to work together to determine the best forecast triggers?  Answer: Yes</p>
+</li>
+<li>
+<p>Can any of those experts correctly determine triggers without consulting the others? Answer: No</p>
+</li>
+</ul>
+<div id="slide-config" data-type="simple" data-next="../hatskill/" data-kobo-id="juTgN3oE" data-width="100%"> </div>
 
 
 

@@ -20,6 +20,12 @@ nav:
 - 'forecast.md'
 - 'forecastanswers.md'
 - 'forecasterror.md'
+- 'forecasterroranswers.md'
+- 'actiondesign.md'
+- 'actiondesignanswers.md'
+- 'designtools.md'
+- 'operation.md'
+- 'finished.md'
 
 plugins:
   - search
