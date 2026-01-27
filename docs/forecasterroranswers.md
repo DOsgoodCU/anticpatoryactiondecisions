@@ -39,4 +39,4 @@
 
 - Can any of those experts correctly determine triggers without consulting the others? Answer: No
 
-<div id="slide-config" data-type="simple" data-next="../hatskill/" data-kobo-id="juTgN3oE" data-width="100%"> </div>
+<div id="slide-config" data-type="simple" data-next="../actiondesign/" data-kobo-id="juTgN3oE" data-width="100%"> </div>
