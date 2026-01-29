@@ -20,6 +20,8 @@ Your agency has the following drought action:
 	- the only way to get yields is with the drought tolerant seeds
 	- Even if they get drought tolerant seeds after the sowing failure, the farmers will have lost lost of money paying the failed high yielding seed costs.
 
+![](seeddistribution.JPG)
+
 Look at the trigger and action table, remember the accuracy discussions from the previous slide.
 
 Now think about what kinds of choices you are willing to take responsiblity for and answer the questions below:

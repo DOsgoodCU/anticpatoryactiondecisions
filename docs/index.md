@@ -3,7 +3,7 @@
 <img src="groupanalyzing.jpg" alt="groupanalyzing.jpg" style="width:500px;">
 
 Last updated: 
-Fri Jan  9 12:36:18 EST 2026
+Tue Jan 27 16:11:20 EST 2026
 
 In this exercise you will imagine you are a disaster decisionmaker 
 thinking about if it is possible to use forecasts to make disaster preparedness actions.
